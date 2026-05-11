@@ -1,0 +1,24 @@
+name: Playwright Docker CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Checkout code
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Build Docker image
+      - name: Build Docker image
+        run: docker build -t aiaxio-playwright-tests .
+
+      # Run Playwright tests inside Docker
+      - name: Run tests
+        run: docker run --rm aiaxio-playwright-tests
