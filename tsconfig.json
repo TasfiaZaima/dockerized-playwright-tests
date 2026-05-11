@@ -1,0 +1,19 @@
+{
+    "compilerOptions": {
+        "target": "ESNext",
+        "module": "Node16",
+        "moduleResolution": "node16",
+        "esModuleInterop": true,
+        "allowSyntheticDefaultImports": true,
+        "strict": true,
+        "types": [
+            "node",
+            "@playwright/test"
+        ],
+        "skipLibCheck": true
+    },
+    "include": [
+        "playwright.config.ts",
+        "tests/**/*.ts"
+    ]
+}

@@ -1,0 +1,10 @@
+version: "3"
+
+services:
+  tests:
+    build: .
+    container_name: aiaxio-playwright-tests
+    volumes:
+      - ./playwright-report:/app/playwright-report
+    environment:
+      - BASE_URL=https://aiaxio.com
