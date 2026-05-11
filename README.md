@@ -123,5 +123,14 @@ This project demonstrates:
 - Parallel test execution in Docker
 - Test artifacts upload (reports, screenshots)
 
+## 🚀 CI/CD Pipeline (GitHub Actions)
+
+This project includes a **GitHub Actions CI pipeline** that:
+
+- Builds the Docker image
+- Runs Playwright tests inside a container
+- Executes tests automatically on every push or pull request
+
+👉 Location: `.github/workflows/playwright-ci.yml`
 
 
